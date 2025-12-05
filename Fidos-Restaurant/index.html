@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fido's Restaurant - مطعم فيدو</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Fixed Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="assets/images/logo.jpg" alt="Fido's Logo">
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن منتج...">
+                <button class="search-btn">🔍</button>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#menu">القائمة</a></li>
+                    <li><a href="#reels">الريلز</a></li>
+                    <li><a href="#about">عننا</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <!-- Cart Icon -->
+            <div class="cart-wrapper">
+                <button class="cart-icon" id="cartIcon">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <!-- Cart Dropdown -->
+                <div class="cart-dropdown" id="cartDropdown">
+                    <div class="cart-header">
+                        <h3>السلة</h3>
+                        <button class="close-cart" id="closeCart">✕</button>
+                    </div>
+                    <div class="cart-items" id="cartItems">
+                        <p class="empty-cart">السلة فارغة</p>
+                    </div>
+                    <div class="cart-footer">
+                        <div class="cart-total">
+                            <strong>الإجمالي:</strong>
+                            <span id="totalPrice">0 جنيه</span>
+                        </div>
+                        <button class="checkout-btn" id="checkoutBtn">إنهاء الطلب</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>مرحباً بك في Fido's</h1>
+            <p>أفضل المشروبات والبرجر والبيتزا في المدينة</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="menu-container">
+            <h2>قائمة الطعام</h2>
+            
+            <!-- Burgers Category -->
+            <div class="category">
+                <h3>🍔 البرجر</h3>
+                <div class="products-grid">
+                    <div class="product-card" data-name="برجر كلاسيكي" data-price="45">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="برجر كلاسيكي" class="product-image" data-product="burger-classic">
+                            <label class="image-upload-label" for="burger-classic">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="burger-classic" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>برجر كلاسيكي</h4>
+                        <p class="description">لحم طازج مع جبن وخضار</p>
+                        <p class="price">45 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="برجر دبل" data-price="65">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="برجر دبل" class="product-image" data-product="burger-double">
+                            <label class="image-upload-label" for="burger-double">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="burger-double" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>برجر دبل</h4>
+                        <p class="description">لحم مزدوج مع جبن وبصل</p>
+                        <p class="price">65 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="برجر بيكون" data-price="75">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="برجر بيكون" class="product-image" data-product="burger-bacon">
+                            <label class="image-upload-label" for="burger-bacon">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="burger-bacon" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>برجر بيكون</h4>
+                        <p class="description">لحم مع بيكون وجبن وصوص</p>
+                        <p class="price">75 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="برجر حار" data-price="55">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="برجر حار" class="product-image" data-product="burger-spicy">
+                            <label class="image-upload-label" for="burger-spicy">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="burger-spicy" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>برجر حار</h4>
+                        <p class="description">لحم مع صوص حار وفلفل</p>
+                        <p class="price">55 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza Category -->
+            <div class="category">
+                <h3>🍕 البيتزا</h3>
+                <div class="products-grid">
+                    <div class="product-card" data-name="بيتزا مارجريتا" data-price="50">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="بيتزا مارجريتا" class="product-image" data-product="pizza-margherita">
+                            <label class="image-upload-label" for="pizza-margherita">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="pizza-margherita" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>بيتزا مارجريتا</h4>
+                        <p class="description">جبن وطماطم وريحان</p>
+                        <p class="price">50 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="بيتزا بيبروني" data-price="60">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="بيتزا بيبروني" class="product-image" data-product="pizza-pepperoni">
+                            <label class="image-upload-label" for="pizza-pepperoni">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="pizza-pepperoni" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>بيتزا بيبروني</h4>
+                        <p class="description">جبن وبيبروني وصوص</p>
+                        <p class="price">60 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="بيتزا خضار" data-price="55">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="بيتزا خضار" class="product-image" data-product="pizza-veggie">
+                            <label class="image-upload-label" for="pizza-veggie">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="pizza-veggie" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>بيتزا خضار</h4>
+                        <p class="description">خضار متنوعة وجبن</p>
+                        <p class="price">55 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="بيتزا سوبريم" data-price="75">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="بيتزا سوبريم" class="product-image" data-product="pizza-supreme">
+                            <label class="image-upload-label" for="pizza-supreme">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="pizza-supreme" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>بيتزا سوبريم</h4>
+                        <p class="description">لحم وخضار وجبن مزدوج</p>
+                        <p class="price">75 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks Category -->
+            <div class="category">
+                <h3>🥤 المشروبات</h3>
+                <div class="products-grid">
+                    <div class="product-card" data-name="عصير برتقال" data-price="15">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="عصير برتقال" class="product-image" data-product="drink-orange">
+                            <label class="image-upload-label" for="drink-orange">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="drink-orange" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>عصير برتقال</h4>
+                        <p class="description">عصير برتقال طازج</p>
+                        <p class="price">15 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="عصير ليمون" data-price="12">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="عصير ليمون" class="product-image" data-product="drink-lemon">
+                            <label class="image-upload-label" for="drink-lemon">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="drink-lemon" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>عصير ليمون</h4>
+                        <p class="description">عصير ليمون بارد منعش</p>
+                        <p class="price">12 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="مشروب الكولا" data-price="10">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="مشروب الكولا" class="product-image" data-product="drink-cola">
+                            <label class="image-upload-label" for="drink-cola">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="drink-cola" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>مشروب الكولا</h4>
+                        <p class="description">كولا بارد ومنعش</p>
+                        <p class="price">10 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                    <div class="product-card" data-name="عصير الرمان" data-price="20">
+                        <div class="product-image-wrapper">
+                            <img src="" alt="عصير الرمان" class="product-image" data-product="drink-pomegranate">
+                            <label class="image-upload-label" for="drink-pomegranate">
+                                <span>📷 رفع صورة</span>
+                                <input type="file" id="drink-pomegranate" class="image-upload" accept="image/*">
+                            </label>
+                        </div>
+                        <h4>عصير الرمان</h4>
+                        <p class="description">عصير رمان طبيعي 100%</p>
+                        <p class="price">20 جنيه</p>
+                        <button class="add-btn">أضف للسلة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reels Section -->
+    <section id="reels" class="reels">
+        <div class="reels-container">
+            <div class="reels-header">
+                <h2>الريلز</h2>
+                <button class="add-video-btn" id="addVideoBtn">➕ إضافة فيديو</button>
+            </div>
+            <div class="reels-grid" id="reelsGrid">
+                <div class="reel-item">
+                    <video controls width="100%" height="auto">
+                        <source src="assets/videos/promo.mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديو
+                    </video>
+                    <button class="delete-video-btn" onclick="deleteVideo(-1)">🗑️ حذف</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <h2>عن Fido's</h2>
+            <p>نحن نقدم أفضل المأكولات السريعة بجودة عالية وأسعار مناسبة. كل منتجاتنا مصنوعة بحب وعناية لتقديم أفضل تجربة طعام لعملائنا الكرام.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>تواصل معنا</h2>
+            <div class="contact-info">
+                <p><strong>الهاتف:</strong> 01080058321</p>
+                <p><strong>البريد الإلكتروني:</strong> info@fidos.com</p>
+                <p><strong>العنوان:</strong> شارع النيل، القاهرة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Fido's Restaurant. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">✕</button>
+            <h2>إكمال الطلب</h2>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="customerName">اسم العميل:</label>
+                    <input type="text" id="customerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">رقم الهاتف:</label>
+                    <input type="tel" id="customerPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerAddress">العنوان:</label>
+                    <textarea id="customerAddress" rows="3" required></textarea>
+                </div>
+                <div class="order-summary">
+                    <h3>ملخص الطلب:</h3>
+                    <div id="orderSummary"></div>
+                    <p class="order-total">الإجمالي: <span id="orderTotal">0</span> جنيه</p>
+                </div>
+                <button type="submit" class="submit-btn">إرسال الطلب</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Video URL Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeVideoModal">✕</button>
+            <h2>إضافة فيديو جديد</h2>
+            <form id="videoForm">
+                <div class="form-group">
+                    <label for="videoUrl">رابط الفيديو (URL):</label>
+                    <input type="url" id="videoUrl" placeholder="https://example.com/video.mp4" required>
+                    <small style="color: #7f8c8d; margin-top: 0.5rem; display: block;">
+                        ضعي رابط الفيديو المباشر (مثل: رابط من Google Drive، YouTube، أو أي موقع آخر)
+                    </small>
+                </div>
+                <button type="submit" class="submit-btn">إضافة الفيديو</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
